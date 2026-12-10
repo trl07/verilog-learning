@@ -1,0 +1,7 @@
+# Verilog Learning
+
+My journey learning digital design with Verilog, from basic logic gates to a UART + FIFO project.
+
+| Lesson | Topic | Status |
+|---|---|---|
+| [lesson01](lesson01/) | Combinational logic: mux2, half_adder, full_adder | Done |
