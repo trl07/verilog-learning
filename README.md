@@ -5,3 +5,4 @@ My journey learning digital design with Verilog, from basic logic gates to a UAR
 | Lesson | Topic | Status |
 |---|---|---|
 | [lesson01](lesson01/) | Combinational logic: mux2, half_adder, full_adder | Done |
+| [lesson02](lesson02/) | Vectors and a 4-bit ripple-carry adder | Done |
