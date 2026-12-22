@@ -10,3 +10,4 @@ My journey learning digital design with Verilog, from basic logic gates to a UAR
 | [lesson04](lesson04/) | Parameters and FSM: tick_gen, seq101 | Done |
 | [lesson05](lesson05/) | UART transmitter: uart_tx | Done |
 | [lesson06](lesson06/) | UART receiver: uart_rx | Done |
+| [lesson07](lesson07/) | Synchronous FIFO: fifo | Done |
