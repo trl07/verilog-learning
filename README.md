@@ -11,3 +11,4 @@ My journey learning digital design with Verilog, from basic logic gates to a UAR
 | [lesson05](lesson05/) | UART transmitter: uart_tx | Done |
 | [lesson06](lesson06/) | UART receiver: uart_rx | Done |
 | [lesson07](lesson07/) | Synchronous FIFO: fifo | Done |
+| [lesson08](lesson08/) | UART with FIFO: uart_top (loopback HELLO) | Done |
